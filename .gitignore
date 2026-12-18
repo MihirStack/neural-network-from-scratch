@@ -1,13 +1,14 @@
-# Python environment
-venv/
-.env
+
+# Python
 __pycache__/
 *.py[cod]
 
+# Virtual environment
+venv/
+.env
+
 # Testing
 .pytest_cache/
-.coverage
-htmlcov/
 
 # IDE
 .vscode/
@@ -17,7 +18,7 @@ htmlcov/
 data/*
 !data/.gitkeep
 
-# Model checkpoints
+# Model files
 models/*
 !models/.gitkeep
 
@@ -25,7 +26,8 @@ models/*
 outputs/*
 !outputs/.gitkeep
 !outputs/mnist_samples.png
+!outputs/relu_activation.png
 
-# Operating system
+# OS files
 .DS_Store
 Thumbs.db
