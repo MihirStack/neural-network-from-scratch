@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pytest
+
+Library	       Purpose
+_____________________________________________________
+NumPy	       Neural network mathematical calculations
+Matplotlib	   Graphs and visualizations
+Pytest	       Automated testing

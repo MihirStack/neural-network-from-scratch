@@ -1,0 +1,31 @@
+# Python environment
+venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Model checkpoints
+models/*
+!models/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+!outputs/mnist_samples.png
+
+# Operating system
+.DS_Store
+Thumbs.db
