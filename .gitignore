@@ -6,28 +6,41 @@ __pycache__/
 # Virtual environment
 venv/
 .env
+.env.*
 
-# Testing
+# Testing and cache
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # IDE
 .vscode/
 .idea/
 
-# Dataset files
+# Dataset files (keep folder, ignore downloaded datasets)
 data/*
 !data/.gitkeep
 
 # Model files
+# Keep the trained model available for GitHub project demonstration
 models/*
 !models/.gitkeep
+!models/mnist_model.npz
 
 # Generated outputs
 outputs/*
 !outputs/.gitkeep
+
+# Keep useful project visualizations
 !outputs/mnist_samples.png
 !outputs/relu_activation.png
+!outputs/training_loss.png
+!outputs/training_accuracy.png
+
+# Ignore temporary training history
+outputs/*.npz
 
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
