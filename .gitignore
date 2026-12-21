@@ -1,46 +1,35 @@
 
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # Virtual environment
 venv/
 .env
 .env.*
 
-# Testing and cache
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
 # IDE
 .vscode/
 .idea/
 
-# Dataset files (keep folder, ignore downloaded datasets)
+# Downloaded MNIST dataset
 data/*
 !data/.gitkeep
 
-# Model files
-# Keep the trained model available for GitHub project demonstration
-models/*
-!models/.gitkeep
-!models/mnist_model.npz
+# Generated model files
+# Keep the trained models available for GitHub users.
+# If a model exceeds GitHub's 100 MB file limit,
+# use Git LFS or provide it as a separate release.
+# Do not ignore the .npz model files.
 
-# Generated outputs
-outputs/*
-!outputs/.gitkeep
-
-# Keep useful project visualizations
-!outputs/mnist_samples.png
-!outputs/relu_activation.png
-!outputs/training_loss.png
-!outputs/training_accuracy.png
-
-# Ignore temporary training history
+# Generated output data
 outputs/*.npz
 
-# OS files
+# Generated images
+# Keep useful visualizations in GitHub.
+
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
