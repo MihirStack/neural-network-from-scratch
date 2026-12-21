@@ -82,3 +82,28 @@ Future improvements may include:
 - Improved image preprocessing.
 - Data augmentation.
 - Comparing different hidden layer sizes.
+
+
+## Model Performance
+
+### Original Model vs Improved Model
+
+| Metric | Original | Improved |
+|---|---:|---:|
+| Epochs | 5 | 8 |
+| Learning Rate | 0.01 | 0.01 |
+| Test Accuracy | 91.72% | 92.39% |
+| Macro F1-score | 91.61% | 92.28% |
+| Correct Predictions | 9,172 | 9,239 |
+| Incorrect Predictions | 828 | 761 |
+
+### Improvement
+
+- Accuracy improved by 0.67 percentage points.
+- 67 additional correct predictions.
+- Macro F1-score improved from 91.61% to 92.28%.
+
+The improved model was selected using validation performance
+and evaluated separately on the MNIST test dataset.
+
+![Model Comparison](outputs/model_comparison.png)
